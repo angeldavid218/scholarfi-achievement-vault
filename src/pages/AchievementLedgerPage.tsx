@@ -491,6 +491,14 @@ export const AchievementLedgerPage = () => {
               Emite, vincula y verifica credenciales académicas on-chain: roster, cursos y logros
               en una sola bóveda.
             </p>
+            <div className="flex flex-wrap gap-3">
+              <a className="link link-primary w-fit text-sm" href="/add-student">
+                Quick add student · Blink
+              </a>
+              <a className="link link-primary w-fit text-sm" href="/register-achievement">
+                Register achievement · Blink
+              </a>
+            </div>
           </div>
           <div className="flex w-full flex-col items-stretch gap-3 sm:flex-row sm:items-start sm:justify-end lg:w-auto lg:flex-col lg:items-end">
             <div className="flex flex-col items-stretch gap-1 sm:items-end">
